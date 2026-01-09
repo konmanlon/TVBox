@@ -1,3 +1,26 @@
+# 变更说明
+
+- 添加开机自启
+- 添加签名
+- 取消构建 Python 版本
+
+
+# 编译
+
+```shell
+sh ./gradlew assemblerelease --build-cache --parallel --daemon --warning-mode all
+```
+
+APK 安装包输出目录: `./app/build/outputs/apk/`
+
+参阅: https://github.com/o0HalfLife0o/TVBoxOSC
+
+
+# 源码
+
+https://github.com/takagen99/Box
+
+
 # Box
 
 === Source Code - Editing the app default settings ===
